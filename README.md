@@ -1,3 +1,3 @@
 # Data-Demo
 This is just data demo
-Develpoer Sanjeet Tandukar
+Developer Sanjeet Tandukar
